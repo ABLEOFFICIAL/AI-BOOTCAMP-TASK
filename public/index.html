@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Bootcamp Chat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-gray-900 text-white flex flex-col items-center justify-center min-h-screen"
+  >
+    <div class="w-full max-w-md bg-gray-800 rounded-2xl shadow-lg p-6">
+      <h1 class="text-2xl font-bold text-center mb-4">Jovia 💡</h1>
+      <div
+        id="chat-box"
+        class="h-80 overflow-y-auto p-3 bg-gray-700 rounded-lg mb-4 space-y-3"
+      ></div>
+      <form id="chat-form" class="flex space-x-2">
+        <input
+          id="user-input"
+          type="text"
+          placeholder="💬 Ask me anything about AI..."
+          class="flex-1 p-2 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          required
+        />
+
+        <button
+          class="bg-blue-600 px-4 py-2 rounded-lg hover:bg-blue-700 transition-all"
+          type="submit"
+        >
+          Send
+        </button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
